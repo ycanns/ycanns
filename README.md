@@ -49,7 +49,7 @@ Explore selected public outputs from my research and data storytelling. Click an
     </td>
     <td width="50%" valign="top">
       <h3>Urban Data Stories: Sejong</h3>
-      <a href="https://github.com/ycanns/sejong-data-story">
+      <a href="https://ycanns.github.io/sejong-data-story/?view=1">
         <img src="https://raw.githubusercontent.com/ycanns/sejong-data-story/master/sj-flow-map.png" width="440" alt="2023 migration inflows to Sejong from other Korean provinces and metropolitan cities"/>
       </a>
       <p>Communicating population growth, migration, age structure, and commercial vacancy through official statistics.</p>
