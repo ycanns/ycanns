@@ -39,7 +39,7 @@ Explore selected public outputs from my research and data storytelling. Click an
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/#national">Population Mobility &amp; GeoAI</a></h3>
+      <h3>Population Mobility &amp; GeoAI</h3>
       <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/#national">
         <img src="https://raw.githubusercontent.com/ycanns/POP_MOVE_2026_MAPS/main/cnn-gat/explore-assets/maps/age20/2030_netflow.png" width="440" alt="2030 net migration allocation scenario for people in their twenties"/>
       </a>
