@@ -71,6 +71,17 @@ Explore selected public outputs from my research and data storytelling. Click an
       <a href="https://github.com/ycanns/2026_TM#2026-territorial-monitoring">Explore the accessibility maps</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Voxel-Based Urban Digital Twins &amp; Climate Analysis</h3>
+      <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/">
+        <img src="https://raw.githubusercontent.com/ycanns/voxcity-seoul/main/road_proxy_design/verification/seoul_5m_preview.png" width="880" alt="Seoul street network analysis on a 5 m voxel grid"/>
+      </a>
+      <p>Exploring 3D urban environments, solar exposure, vegetation effects, and grid-based street network analysis using VoxCity across six cities.</p>
+      <p><sub>Preview: Seoul street network analysis on a 5 m grid using OpenStreetMap street centrelines; not a solar exposure map.</sub></p>
+      <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/">Explore the 3D urban visualizations</a> · <a href="https://ycanns.github.io/voxcity-seoul/en/#grid">Explore Seoul's 5 m urban patterns</a> · <a href="https://github.com/ycanns/voxcity-seoul">Repository</a>
+    </td>
+  </tr>
 </table>
 
 <details>
