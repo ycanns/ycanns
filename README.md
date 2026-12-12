@@ -39,13 +39,13 @@ Explore selected public outputs from my research and data storytelling. Click an
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Population Mobility & GeoAI</h3>
-      <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/cnn-gat/">
+      <h3><a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/#national">Population Mobility &amp; GeoAI</a></h3>
+      <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/#national">
         <img src="https://raw.githubusercontent.com/ycanns/POP_MOVE_2026_MAPS/main/cnn-gat/explore-assets/maps/age20/2030_netflow.png" width="440" alt="2030 net migration allocation scenario for people in their twenties"/>
       </a>
       <p>Exploring population movement through spatial models, demographic constraints, and grid-based allocation scenarios.</p>
       <p><sub>Preview: a 2030 scenario for people in their twenties, not an observed outcome or an official population projection.</sub></p>
-      <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/">Population &amp; Migration Explorer</a> · <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/">National net migration dashboard</a> · <a href="https://github.com/ycanns/POP_MOVE_2026_MAPS">Repository</a>
+      <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/#national">Population &amp; Migration Explorer</a> · <a href="https://github.com/ycanns/POP_MOVE_2026_MAPS">Repository</a>
     </td>
     <td width="50%" valign="top">
       <h3>Urban Data Stories: Sejong</h3>
