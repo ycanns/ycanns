@@ -45,7 +45,7 @@ Explore selected public outputs from my research and data storytelling. Click an
       </a>
       <p>Exploring population movement through spatial models, demographic constraints, and grid-based allocation scenarios.</p>
       <p><sub>Preview: a 2030 scenario for people in their twenties, not an observed outcome or an official population projection.</sub></p>
-      <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/#national">Population &amp; Migration Explorer</a> · <a href="https://github.com/ycanns/POP_MOVE_2026_MAPS">Repository</a>
+      <a href="https://github.com/ycanns/POP_MOVE_2026_MAPS">Repository</a>
     </td>
     <td width="50%" valign="top">
       <h3>Urban Data Stories: Sejong</h3>
