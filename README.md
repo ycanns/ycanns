@@ -73,6 +73,17 @@ Explore selected public outputs from my research and data storytelling. Click an
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <h3>Gaps in Access to Everyday Services</h3>
+      <a href="https://ycanns.github.io/Vulnerable_Folks/">
+        <img src="assets/service-access-korea.png" width="880" alt="Maps of South Korea showing complaint counts, population, and complaints per 1,000 residents, with Pyeongchang County highlighted"/>
+      </a>
+      <p>Where are services hard to reach even though few complaints are filed? Compare 229 local areas in South Korea and explore access to hospitals, bus stops, and public facilities in 2D and 3D.</p>
+      <p><sub>With Pyeongchang County selected, the maps show total complaints, average population, and annual complaints per 1,000 residents for 2021–2025.</sub></p>
+      <a href="https://ycanns.github.io/Vulnerable_Folks/">Explore the interactive report (in Korean)</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>Voxel-Based Urban Digital Twins &amp; Climate Analysis</h3>
       <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/">
         <img src="assets/seoul_5m_preview.png" width="880" alt="Seoul street network analysis on a 5 m voxel grid"/>
