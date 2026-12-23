@@ -85,11 +85,11 @@ Explore selected public outputs from my research and data storytelling. Click an
   <tr>
     <td colspan="2" valign="top">
       <h3>Voxel-Based Urban Digital Twins &amp; Climate Analysis</h3>
-      <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/">
-        <img src="assets/seoul_5m_preview.png" width="880" alt="Seoul street network analysis on a 5 m voxel grid"/>
+      <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/#seoul">
+        <img src="assets/voxcity-seoul-solar-3d.png" width="880" alt="3D view of Gwanghwamun and Jongno, Seoul, on a 5 m grid. Yellow sunlit façades contrast with blue shadows at noon on January 1. Green marks tree canopy."/>
       </a>
       <p>Exploring 3D urban environments, solar exposure, vegetation effects, and grid-based street network analysis using VoxCity across six cities.</p>
-      <p><sub>Preview: Seoul street network analysis on a 5 m grid using OpenStreetMap street centrelines; not a solar exposure map.</sub></p>
+      <p><sub>Seoul at noon on January 1. This view combines modeled solar irradiance on roofs and walls with sunlight at pedestrian height. Green marks tree canopy. Data from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> and <a href="https://climate.onebuilding.org/">Climate.OneBuilding</a>.</sub></p>
       <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/">Explore the 3D urban visualizations</a> · <a href="https://ycanns.github.io/voxcity-seoul/en/#grid">Explore Seoul's 5 m urban patterns</a> · <a href="https://github.com/ycanns/voxcity-seoul">Repository</a>
     </td>
   </tr>
