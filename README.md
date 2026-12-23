@@ -40,17 +40,17 @@ Explore selected public outputs from my research and data storytelling. Click an
   <tr>
     <td width="50%" valign="top">
       <h3>Population Mobility &amp; GeoAI</h3>
-      <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/#grid">
-        <img src="assets/net-migration-2030-age20-3d.png" width="440" alt="3D map of projected 2030 net migration for ages 20–29 in South Korea. Red indicates net inflow and blue indicates net outflow."/>
+      <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/?lang=en&amp;view=net&amp;year=2030&amp;group=age20&amp;to=50110&amp;viewpoint=profile#grid">
+        <img src="assets/net-migration-2030-age20-3d.png" width="440" alt="3D net migration map for ages 20–29 in 2030, with the ten leading origins of projected moves to Jeju City. Red indicates net inflow and blue indicates net outflow. Dokdo is marked east of Ulleungdo."/>
       </a>
       <p>Exploring population movement through spatial models, demographic constraints, and grid-based allocation scenarios.</p>
-      <p><sub>Preview: a 2030 scenario for people in their twenties, not an observed outcome or an official population projection.</sub></p>
+      <p><sub>In this 2030 scenario for ages 20–29, the curves connect the ten leading origins of projected moves to Jeju City. The columns show relative net migration by grid cell.</sub></p>
       <a href="https://github.com/ycanns/POP_MOVE_2026_MAPS">Explore Population Mobility &amp; GeoAI</a>
     </td>
     <td width="50%" valign="top">
       <h3>Urban Data Stories: Sejong</h3>
-      <a href="https://ycanns.github.io/sejong-data-story/?view=1">
-        <img src="https://raw.githubusercontent.com/ycanns/sejong-data-story/master/sj-flow-map.png" width="440" alt="2023 migration inflows to Sejong from other Korean provinces and metropolitan cities"/>
+      <a href="https://ycanns.github.io/sejong-data-story/?view=1&amp;lang=en#sj-flow">
+        <img src="assets/sejong-inflows-2023.png" width="440" alt="2023 migration inflows to Sejong from other Korean provinces and metropolitan cities"/>
       </a>
       <p>Communicating population growth, migration, age structure, and commercial vacancy through official statistics.</p>
       <p><sub>Preview: observed interregional inflows in 2023. Lines connect representative locations, not actual travel routes.</sub></p>
