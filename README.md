@@ -41,7 +41,7 @@ Explore selected public outputs from my research and data storytelling. Click an
     <td width="50%" valign="top">
       <h3>Population Mobility &amp; GeoAI</h3>
       <a href="https://ycanns.github.io/POP_MOVE_2026_MAPS/dashboard-20261127/?lang=en&amp;view=net&amp;year=2030&amp;group=age20&amp;to=50110&amp;viewpoint=profile#grid">
-        <img src="assets/net-migration-2030-age20-3d.png" width="440" alt="3D net migration map for ages 20–29 in 2030, with the ten leading origins of projected moves to Jeju City. Red indicates net inflow and blue indicates net outflow. Dokdo is marked east of Ulleungdo."/>
+        <img src="assets/jeju-inflows-2030-3d.png" width="440" alt="3D net migration map for ages 20–29 in 2030, with the ten leading origins of projected moves to Jeju City. Red indicates net inflow and blue indicates net outflow. Dokdo is marked east of Ulleungdo."/>
       </a>
       <p>Exploring population movement through spatial models, demographic constraints, and grid-based allocation scenarios.</p>
       <p><sub>In this 2030 scenario for ages 20–29, the curves connect the ten leading origins of projected moves to Jeju City. The columns show relative net migration by grid cell.</sub></p>
