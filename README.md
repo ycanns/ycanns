@@ -105,7 +105,7 @@ Explore selected public outputs from my research and data storytelling. Click an
       </a>
       <ul>
         <li>Illegal parking and stopping reports · 2021–2023</li>
-        <li>2021~2023년 1km 격자별 불법주정차 신고 분포</li>
+        <li>수도권 1km 격자별 불법주정차 신고 분포</li>
       </ul>
       <p>Spatial visualizations of citizen-reported issues using civil complaint data from 2021–2023.</p>
       <p>Connecting administrative data with place-based questions about everyday problems and public-service needs.</p>
