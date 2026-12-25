@@ -141,6 +141,17 @@ Explore selected public outputs from my research and data storytelling. Click an
 
 </details>
 
+<details>
+<summary><b>Do you want to have something fun?</b></summary>
+
+<a href="https://ycanns.github.io/Flight_Game/">
+  <img src="assets/aeris-flight.png" width="880" alt="Play AERIS, a 3D flight simulator featuring the F-27 Falcon over Tokyo. / 도쿄 상공을 나는 F-27 팰컨이 그려진 AERIS 3D 비행 시뮬레이터 바로가기"/>
+</a>
+
+**[Play AERIS](https://ycanns.github.io/Flight_Game/)** · **[비행 시뮬레이터 바로가기](https://ycanns.github.io/Flight_Game/)**
+
+</details>
+
 ## Areas of Expertise
 
 - **GeoAI & Spatiotemporal Modeling** — Spatial data integration, grid-based analysis, graph learning, and time-series modeling for population and urban dynamics.
