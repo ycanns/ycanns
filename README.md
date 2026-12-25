@@ -143,11 +143,11 @@ Explore selected public outputs from my research and data storytelling. Click an
         <img src="assets/odme-five-zone.gif" alt="Five-zone simulation with 10% to 50% of road counts missing. Amber dashes mark withheld counts. Arrows show direction and the header tracks OD error."/>
       </a>
       <ul>
-        <li>Trip estimates between five zones</li>
+        <li>OD flows across five zones</li>
         <li>5개 존 간 통행량 추정</li>
       </ul>
       <ul>
-        <li>Vary initial demand and the share of missing counts to compare OD errors</li>
+        <li>Test how OD error varies with prior demand and missing counts</li>
         <li>초기 수요와 교통량 누락률에 따른 OD 추정 오차 비교</li>
       </ul>
       <a href="https://ycanns.github.io/ODME/?lang=en">Open simulator</a> · <a href="https://ycanns.github.io/ODME/?lang=ko">한국어 시뮬레이터</a>
@@ -157,12 +157,12 @@ Explore selected public outputs from my research and data storytelling. Click an
         <img src="assets/odme-ktdb.gif" alt="South Korea’s road network from the initial OD matrix through three updates. 3D columns show average two-way person trips per site in 201 areas. Holdout RMSE falls from 20,953.95 to 18,676.25."/>
       </a>
       <ul>
-        <li>2D and 3D road maps of Korea’s 247 zones</li>
-        <li>전국 247존 도로망의 2D·3D 지도</li>
+        <li>Road flows in 2D and 3D</li>
+        <li>전국 247존 도로 배정량의 2D·3D 지도</li>
       </ul>
       <ul>
-        <li>Track road flows, the assignment gap and validation error by OD update</li>
-        <li>OD 갱신 회차별 도로 배정량과 상대 격차, 검증 오차 비교</li>
+        <li>Track the FW gap and holdout RMSE by OD round</li>
+        <li>OD 갱신별 배정 상대 격차와 검증 RMSE 비교</li>
       </ul>
       <a href="https://ycanns.github.io/ODME/ktdb/?lang=en">Open dashboard</a> · <a href="https://ycanns.github.io/ODME/ktdb/?lang=ko">한국어 대시보드</a>
     </td>
