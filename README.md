@@ -148,6 +148,10 @@ Explore selected public outputs from my research and data storytelling. Click an
   <img src="assets/aeris-atlas-seoul.png" width="880" alt="Play AERIS, a 3D flight simulator featuring the A-80 Atlas over Seoul. / 서울 상공을 나는 A-80 아틀라스 여객기가 그려진 AERIS 3D 비행 시뮬레이터 바로가기"/>
 </a>
 
+<a href="https://ycanns.github.io/Chess_Game/">
+  <img src="assets/alien-chess.png" width="880" alt="Play Alien Chess, a 3D chess game with mint and pink aliens. / 민트색과 분홍색 외계인 말로 AI 또는 친구와 겨루는 3D 체스 게임 바로가기"/>
+</a>
+
 </details>
 
 ## Areas of Expertise
