@@ -156,6 +156,10 @@ Explore selected public outputs from my research and data storytelling. Click an
   <img src="assets/alien-chess.png" width="880" alt="Play Alien Chess, a 3D chess game with mint and pink aliens. / 민트색과 분홍색 외계인 말로 AI 또는 친구와 겨루는 3D 체스 게임 바로가기"/>
 </a>
 
+<a href="https://ycanns.github.io/FIFA_Sim/">
+  <img src="assets/floodlight.png" width="880" alt="Play FLOODLIGHT, an 11v11 3D football game against the AI or a friend. / AI 또는 친구와 겨루는 11대11 3D 축구 게임 FLOODLIGHT 바로가기"/>
+</a>
+
 </details>
 
 ## Areas of Expertise
