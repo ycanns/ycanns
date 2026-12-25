@@ -97,7 +97,7 @@ Explore selected public outputs from my research and data storytelling. Click an
     <td colspan="2" valign="top">
       <h3>SUMO + AReBIC · Connected Vehicle Simulation</h3>
       <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en">
-        <img src="assets/sumo-arebic.png" width="880" alt="SUMO + AReBIC at 81 s. Vehicle v28 turns left. Its path, speed, acceleration, first contact, grant and entry times appear together. / 81초 시점의 좌회전 차량 v28과 주행 궤적, 속도·가감속도, 통신·허가·진입 시각"/>
+        <img src="assets/sumo-arebic.gif" width="880" alt="SUMO + AReBIC replay of vehicle v28 receiving an entry grant and turning left, with its trajectory, speed and acceleration. / 차량 v28의 진입 허가와 좌회전, 주행 궤적 및 속도·가감속도 변화"/>
       </a>
       <ul>
         <li>Follow a vehicle through an intersection and compare its first OBU–RSE contact, entry grant and actual entry.</li>
