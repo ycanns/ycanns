@@ -50,7 +50,7 @@ Explore selected public outputs from my research and data storytelling. Click an
     <td width="50%" valign="top">
       <h3>Urban Data Stories: Sejong</h3>
       <a href="https://ycanns.github.io/sejong-data-story/?view=1&amp;lang=en#sj-flow">
-        <img src="assets/sejong-inflows-2023.png" width="440" alt="2023 migration inflows to Sejong from other Korean provinces and metropolitan cities"/>
+        <img src="assets/sejong-preview.svg" width="440" alt="2023 migration inflows to Sejong from other Korean provinces and metropolitan cities. Flow width increases by 1 px per 1,000 movers. Map of 2023 regions based on Natural Earth."/>
       </a>
       <p>Communicating population growth, migration, age structure, and commercial vacancy through official statistics.</p>
       <p><sub>Preview: observed interregional inflows in 2023. Lines connect representative locations, not actual travel routes.</sub></p>
@@ -91,6 +91,19 @@ Explore selected public outputs from my research and data storytelling. Click an
       <p>Exploring 3D urban environments, solar exposure, vegetation effects, and grid-based street network analysis using VoxCity across six cities.</p>
       <p><sub>Seoul at noon on January 1. This view combines modeled solar irradiance on roofs and walls with sunlight at pedestrian height. Green marks tree canopy. Data from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> and <a href="https://climate.onebuilding.org/">Climate.OneBuilding</a>.</sub></p>
       <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/">Explore the 3D urban visualizations</a> · <a href="https://ycanns.github.io/voxcity-seoul/en/#grid">Explore Seoul's 5 m urban patterns</a> · <a href="https://github.com/ycanns/voxcity-seoul">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>SUMO + AReBIC · Connected Vehicle Simulation</h3>
+      <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en">
+        <img src="assets/sumo-arebic.png" width="880" alt="SUMO + AReBIC at 81 s. Vehicle v28 turns left. Its path, speed, acceleration, first contact, grant and entry times appear together. / 81초 시점의 좌회전 차량 v28과 주행 궤적, 속도·가감속도, 통신·허가·진입 시각"/>
+      </a>
+      <ul>
+        <li>Follow a vehicle through an intersection and compare its first OBU–RSE contact, entry grant and actual entry.</li>
+        <li>차량별 궤적과 속도·가감속도 추적, OBU–RSE 통신 시작·진입 허가·실제 진입 시점 비교</li>
+      </ul>
+      <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en"><b>Open visualization</b></a> · <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=ko"><b>시각화 바로가기</b></a> · <a href="https://github.com/ycanns/AReBIC">Repository</a>
     </td>
   </tr>
 </table>
