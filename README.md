@@ -145,7 +145,7 @@ Explore selected public outputs from my research and data storytelling. Click an
 <summary><b>Do you want to have something fun?</b></summary>
 
 <a href="https://ycanns.github.io/Flight_Game/">
-  <img src="assets/aeris-flight.png" width="880" alt="Play AERIS, a 3D flight simulator featuring the A-80 Atlas over Tokyo. / 도쿄 상공을 나는 A-80 아틀라스 여객기가 그려진 AERIS 3D 비행 시뮬레이터 바로가기"/>
+  <img src="assets/aeris-atlas.png" width="880" alt="Play AERIS, a 3D flight simulator featuring the A-80 Atlas over Tokyo. / 도쿄 상공을 나는 A-80 아틀라스 여객기가 그려진 AERIS 3D 비행 시뮬레이터 바로가기"/>
 </a>
 
 **[Play AERIS](https://ycanns.github.io/Flight_Game/)** · **[비행 시뮬레이터 바로가기](https://ycanns.github.io/Flight_Game/)**
