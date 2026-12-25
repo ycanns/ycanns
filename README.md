@@ -113,11 +113,11 @@ Explore selected public outputs from my research and data storytelling. Click an
     </td>
     <td width="50%" valign="top">
       <a href="https://ycanns.github.io/2026_TM/accessibility/?region=11&amp;facility=terminal&amp;period=day&amp;area=1111053000&amp;lang=en">
-        <img src="assets/terminal-access-seoul.png" width="440" alt="Bus terminal access in Seoul by transit and walking versus car. In Sajik-dong, the daily averages are 39.6 and 26.7 minutes. / 서울 동별 여객자동차터미널 접근시간 비교. 사직동 일평균은 대중교통·도보 39.6분, 승용차 26.7분"/>
+        <img src="assets/seoul-access-times.gif" alt="Daily average travel times in Seoul by transit and walking versus driving, cycling through airports, bus terminals and rail stations every four seconds. / 서울 동별 대중교통·도보와 승용차 일평균 접근시간 비교. 공항, 여객자동차터미널, 철도역 순으로 4초마다 전환"/>
       </a>
       <ul>
-        <li>Seoul bus terminals · Transit + walk vs. car</li>
-        <li>서울 터미널 접근시간 · 대중교통·도보와 승용차</li>
+        <li>Seoul · Airports → Bus terminals → Rail stations</li>
+        <li>서울 · 공항 → 여객자동차터미널 → 철도역</li>
       </ul>
       <ul>
         <li>Compare transit and walking with driving to bus terminals, rail stations and airports across four time periods.</li>
