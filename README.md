@@ -93,20 +93,19 @@ Explore selected public outputs from my research and data storytelling. Click an
       <a href="https://ycanns.github.io/voxcity-seoul/regional_demo/">Explore the 3D urban visualizations</a> · <a href="https://ycanns.github.io/voxcity-seoul/en/#grid">Explore Seoul's 5 m urban patterns</a> · <a href="https://github.com/ycanns/voxcity-seoul">Repository</a>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>SUMO + AReBIC · Connected Vehicle Simulation</h3>
-      <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en">
-        <img src="assets/sumo-arebic.gif" width="880" alt="SUMO + AReBIC replay of vehicle v28 receiving an entry grant and turning left, with its trajectory, speed and acceleration. / 차량 v28의 진입 허가와 좌회전, 주행 궤적 및 속도·가감속도 변화"/>
-      </a>
-      <ul>
-        <li>Follow a vehicle through an intersection and compare its first OBU–RSE contact, entry grant and actual entry.</li>
-        <li>차량별 궤적과 속도·가감속도 추적, OBU–RSE 통신 시작·진입 허가·실제 진입 시점 비교</li>
-      </ul>
-      <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en"><b>Open visualization</b></a> · <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=ko"><b>시각화 바로가기</b></a> · <a href="https://github.com/ycanns/AReBIC">Repository</a>
-    </td>
-  </tr>
 </table>
+
+<div>
+  <h3>SUMO + AReBIC · Connected Vehicle Simulation</h3>
+  <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en">
+    <img src="assets/sumo-arebic.gif" width="880" alt="SUMO + AReBIC replay of vehicle v28 receiving an entry grant and turning left, with its trajectory, speed and acceleration. / 차량 v28의 진입 허가와 좌회전, 주행 궤적 및 속도·가감속도 변화"/>
+  </a>
+  <ul>
+    <li>Follow a vehicle through an intersection and compare its first OBU–RSE contact, entry grant and actual entry.</li>
+    <li>차량별 궤적과 속도·가감속도 추적, OBU–RSE 통신 시작·진입 허가·실제 진입 시점 비교</li>
+  </ul>
+  <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en"><b>Open visualization</b></a> · <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=ko"><b>시각화 바로가기</b></a> · <a href="https://github.com/ycanns/AReBIC">Repository</a>
+</div>
 
 <details>
 <summary><b>More visualizations</b></summary>
