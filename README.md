@@ -101,14 +101,16 @@ Explore selected public outputs from my research and data storytelling. Click an
   <tr>
     <td width="50%" valign="top">
       <a href="https://ycanns.github.io/Monitoring/parking-2023.html">
-        <img src="assets/parking-reports-2021-2023.gif" alt="Annual illegal parking and stopping reports per 1 km grid cell in the Seoul area, 2021 to 2023. Color ranges vary by year. / 2021~2023년 수도권 1km 격자별 불법주정차 신고 분포. 연도별로 범례 구간이 다릅니다."/>
+        <img src="assets/parking-reports-2021-2023.gif" alt="Annual illegal parking and stopping reports per 1 km grid cell in the Seoul area, 2021 to 2023. All years use the same scale. / 2021~2023년 수도권 1km 격자별 불법주정차 신고 분포. 세 해 모두 같은 신고 건수 구간을 사용합니다."/>
       </a>
       <ul>
         <li>Illegal parking and stopping reports · 2021–2023</li>
         <li>수도권 1km 격자별 불법주정차 신고 분포</li>
       </ul>
-      <p>Spatial visualizations of citizen-reported issues using civil complaint data from 2021–2023.</p>
-      <p>Connecting administrative data with place-based questions about everyday problems and public-service needs.</p>
+      <ul>
+        <li>Choose a year or select a cell to compare all three years on the same scale.</li>
+        <li>연도를 바꾸거나 격자를 눌러 세 해의 신고 건수를 같은 범례로 비교하세요.</li>
+      </ul>
       <a href="https://github.com/ycanns/Monitoring">Explore the monitoring maps</a>
     </td>
     <td width="50%" valign="top">
