@@ -58,20 +58,6 @@ Explore selected public outputs from my research and data storytelling. Click an
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Civil Complaints & Policy Monitoring</h3>
-      <p>Spatial visualizations of citizen-reported issues using civil complaint data from 2021–2023.</p>
-      <p>Connecting administrative data with place-based questions about everyday problems and public-service needs.</p>
-      <a href="https://github.com/ycanns/Monitoring">Explore the monitoring maps</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Transport Accessibility</h3>
-      <p>Comparing access to airports, passenger terminals, and railway stations by public transit/walking and passenger car.</p>
-      <p>Interactive regional outputs from the 2026 territorial monitoring work.</p>
-      <a href="https://github.com/ycanns/2026_TM#2026-territorial-monitoring">Explore the accessibility maps</a>
-    </td>
-  </tr>
-  <tr>
     <td colspan="2" valign="top">
       <h3>Gaps in Access to Everyday Services</h3>
       <a href="https://ycanns.github.io/Vulnerable_Folks/">
@@ -106,6 +92,23 @@ Explore selected public outputs from my research and data storytelling. Click an
   </ul>
   <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=en"><b>Open visualization</b></a> · <a href="https://ycanns.github.io/AReBIC/?demo=single_requests&amp;t=81&amp;zoom=5.4&amp;vehicle=v28&amp;od=off&amp;lang=ko"><b>시각화 바로가기</b></a> · <a href="https://github.com/ycanns/AReBIC">Repository</a>
 </div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Civil Complaints & Policy Monitoring</h3>
+      <p>Spatial visualizations of citizen-reported issues using civil complaint data from 2021–2023.</p>
+      <p>Connecting administrative data with place-based questions about everyday problems and public-service needs.</p>
+      <a href="https://github.com/ycanns/Monitoring">Explore the monitoring maps</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Transport Accessibility</h3>
+      <p>Comparing access to airports, passenger terminals, and railway stations by public transit/walking and passenger car.</p>
+      <p>Interactive regional outputs from the 2026 territorial monitoring work.</p>
+      <a href="https://github.com/ycanns/2026_TM#2026-territorial-monitoring">Explore the accessibility maps</a>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><b>More visualizations</b></summary>
