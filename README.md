@@ -134,20 +134,36 @@ Explore selected public outputs from my research and data storytelling. Click an
 
 <table>
   <tr>
+    <th width="50%" align="left"><h3>ODME · Five-zone simulator</h3></th>
+    <th width="50%" align="left"><h3>ODME · Korea's 247-zone network</h3></th>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>ODME · Five-zone simulator</h3>
       <a href="https://ycanns.github.io/ODME/?lang=en">
-        <img src="assets/odme-five-zone.gif" width="440" alt="Five-zone simulation with 10% to 50% of road counts missing. Amber dashes mark withheld counts. Arrows show direction and the header tracks OD error."/>
+        <img src="assets/odme-five-zone.gif" alt="Five-zone simulation with 10% to 50% of road counts missing. Amber dashes mark withheld counts. Arrows show direction and the header tracks OD error."/>
       </a>
-      <p>How do missing traffic counts affect estimates of travel between zones? Change the initial demand and the share of missing counts on a five-zone network.</p>
+      <ul>
+        <li>Trip estimates between five zones</li>
+        <li>5개 존 간 통행량 추정</li>
+      </ul>
+      <ul>
+        <li>Vary initial demand and the share of missing counts to compare OD errors</li>
+        <li>초기 수요와 교통량 누락률에 따른 OD 추정 오차 비교</li>
+      </ul>
       <a href="https://ycanns.github.io/ODME/?lang=en">Open simulator</a> · <a href="https://ycanns.github.io/ODME/?lang=ko">한국어 시뮬레이터</a>
     </td>
     <td width="50%" valign="top">
-      <h3>ODME · Korea's 247-zone network</h3>
       <a href="https://ycanns.github.io/ODME/ktdb/?lang=en">
-        <img src="assets/odme-ktdb.gif" width="440" alt="South Korea’s road network from the initial OD matrix through three updates. 3D columns show average two-way person trips per site in 201 areas. Holdout RMSE falls from 20,953.95 to 18,676.25."/>
+        <img src="assets/odme-ktdb.gif" alt="South Korea’s road network from the initial OD matrix through three updates. 3D columns show average two-way person trips per site in 201 areas. Holdout RMSE falls from 20,953.95 to 18,676.25."/>
       </a>
-      <p>Explore the 2D and 3D maps of Korea's national road network. Compare the assignment gap and validation error as origin–destination estimates change.</p>
+      <ul>
+        <li>2D and 3D road maps of Korea’s 247 zones</li>
+        <li>전국 247존 도로망의 2D·3D 지도</li>
+      </ul>
+      <ul>
+        <li>Track road flows, the assignment gap and validation error by OD update</li>
+        <li>OD 갱신 회차별 도로 배정량과 상대 격차, 검증 오차 비교</li>
+      </ul>
       <a href="https://ycanns.github.io/ODME/ktdb/?lang=en">Open dashboard</a> · <a href="https://ycanns.github.io/ODME/ktdb/?lang=ko">한국어 대시보드</a>
     </td>
   </tr>
