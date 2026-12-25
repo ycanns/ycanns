@@ -148,8 +148,6 @@ Explore selected public outputs from my research and data storytelling. Click an
   <img src="assets/aeris-atlas-seoul.png" width="880" alt="Play AERIS, a 3D flight simulator featuring the A-80 Atlas over Seoul. / 서울 상공을 나는 A-80 아틀라스 여객기가 그려진 AERIS 3D 비행 시뮬레이터 바로가기"/>
 </a>
 
-**[Play AERIS](https://ycanns.github.io/Flight_Game/)** · **[비행 시뮬레이터 바로가기](https://ycanns.github.io/Flight_Game/)**
-
 </details>
 
 ## Areas of Expertise
