@@ -95,8 +95,11 @@ Explore selected public outputs from my research and data storytelling. Click an
 
 <table>
   <tr>
+    <th width="50%" align="left"><h3>Civil Complaints & Policy Monitoring</h3></th>
+    <th width="50%" align="left"><h3>Transport Accessibility</h3></th>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>Civil Complaints & Policy Monitoring</h3>
       <a href="https://ycanns.github.io/Monitoring/parking-2023.html">
         <img src="assets/parking-reports-2023.png" width="440" alt="2023 reports of illegal parking and stopping in greater Seoul, by 1 km grid cell. Darker red indicates more reports. / 수도권 1km 격자별 2023년 불법주정차 신고 건수. 붉은색이 진할수록 신고가 많습니다."/>
       </a>
@@ -109,7 +112,6 @@ Explore selected public outputs from my research and data storytelling. Click an
       <a href="https://github.com/ycanns/Monitoring">Explore the monitoring maps</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Transport Accessibility</h3>
       <a href="https://ycanns.github.io/2026_TM/korea_major_express_bus_terminals_map.html#map">
         <img src="assets/bus-terminals-korea.png" width="440" alt="Locations of 58 major express and intercity bus terminals in South Korea. / 전국 주요 고속·시외버스 터미널 58곳의 위치"/>
       </a>
