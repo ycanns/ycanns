@@ -154,7 +154,7 @@ Explore selected public outputs from my research and data storytelling. Click an
     </td>
     <td width="50%" valign="top">
       <a href="https://ycanns.github.io/ODME/ktdb/?lang=en">
-        <img src="assets/odme-ktdb.gif" alt="South Korea’s road network from the initial OD matrix through three updates. 3D columns show average two-way person trips per site in 201 areas. Holdout RMSE falls from 20,953.95 to 18,676.25."/>
+        <img src="assets/odme-ktdb.gif" alt="Korea’s 247-zone network from initial OD through three updates. Thicker, brighter roads show higher two-way flows. Column heights show mean trips per site in 201 areas. Holdout RMSE falls from 20,953.95 to 18,676.25."/>
       </a>
       <ul>
         <li>Road flows in 2D and 3D</li>
